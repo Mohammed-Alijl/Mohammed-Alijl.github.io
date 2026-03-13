@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammed Alajel - Laravel Developer</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/master.css">
+</head>
+
+<body>
+    <div class="progress-bar" id="progressBar"></div>
+
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <div class="particles" id="particles"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">MA</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#resume" class="nav-link">Resume</a></li>
+                <li><a href="#blogs" class="nav-link">Blogs</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="floating-shapes">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 id="heroTitle">Mohammed Alajel</h1>
+                <p class="subtitle">Backend Developer — PHP / Laravel</p>
+                <p class="description">
+                    Result-oriented Backend Developer with strong expertise in the Laravel framework and PHP ecosystem.
+                    I build scalable web applications, optimize SQL database performance, and design secure RESTful APIs
+                    —
+                    turning complex business requirements into clean, efficient, production-ready code.
+                </p>
+                <a href="#contact" class="cta-button">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div>
+                    <img src="./img/me.jpeg" alt="Mohammed Alajel" class="profile-image">
+                </div>
+                <div>
+                    <p class="about-text">
+                        I'm a Backend Developer from Gaza, Palestine, specializing in PHP and the Laravel framework.
+                        I hold a B.Sc. in Software Engineering from Al-Azhar University (GPA 3.5/4.0) and have hands-on
+                        experience building production-grade systems — from RESTful APIs consumed by mobile apps, to
+                        full ERP platforms serving multiple user roles.
+                    </p>
+                    <p class="about-text">
+                        I care deeply about writing clean, maintainable code that follows SOLID principles.
+                        I've optimized database queries cutting execution time by ~30%, written PHPUnit test suites,
+                        and implemented OWASP security standards. Every project I take on, I treat as a craft —
+                        not just a task to complete.
+                    </p>
+
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <i class="fab fa-laravel"></i>
+                            <div>Laravel</div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-php"></i>
+                            <div>PHP (OOP)</div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <div>MySQL</div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-server"></i>
+                            <div>REST API</div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>Security</div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-docker"></i>
+                            <div>Docker</div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-git-alt"></i>
+                            <div>Git/GitHub</div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-linux"></i>
+                            <div>Linux</div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-vial"></i>
+                            <div>PHPUnit</div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-js-square"></i>
+                            <div>JavaScript</div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-bootstrap"></i>
+                            <div>Bootstrap 5</div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-code"></i>
+                            <div>Blade / HTML</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">EduCore ERP & LMS</h3>
+                        <p class="project-description">
+                            Enterprise-grade School ERP and LMS featuring multi-role dashboards, dynamic session-locked
+                            exams, Zoom virtual classrooms, and strict RBAC. Built with Clean Architecture and
+                            Service-Oriented design patterns.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Laravel 12</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">Spatie RBAC</span>
+                            <span class="tech-tag">Zoom API</span>
+                            <span class="tech-tag">Clean Architecture</span>
+                        </div>
+                        <a href="https://github.com/Mohammed-Alijl/EduCore-ERP" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i>
+                            View on GitHub
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Aqar — Real Estate Platform</h3>
+                        <p class="project-description">
+                            A full-featured real estate application featuring a comprehensive admin dashboard. Enables
+                            users to intuitively browse, filter, and list properties, while providing administrators
+                            with a powerful back-office panel to manage listings, users, and site analytics.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Laravel</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">REST API</span>
+                            <span class="tech-tag">Bootstrap 5</span>
+                        </div>
+                        <a href="https://github.com/Mohammed-Alijl/aqar" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i>
+                            View on GitHub
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">ConnectHub — Social Platform</h3>
+                        <p class="project-description">
+                            A feature-rich social media web application. Includes user authentication, posts, likes,
+                            comments, following system, private messaging, and real-time notifications. Built with clean
+                            architecture and Laravel best practices.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Laravel 9</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">Real-time</span>
+                            <span class="tech-tag">Bootstrap 5</span>
+                        </div>
+                        <a href="https://github.com/Mohammed-Alijl/ConnectHub" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i>
+                            View on GitHub
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Instagram Clone API</h3>
+                        <p class="project-description">
+                            A production-ready RESTful API built on Laravel 9 that replicates core Instagram features
+                            including posts, stories, likes, follows, and comments. Features secure authentication and
+                            has been successfully integrated and consumed by a custom Flutter mobile application.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Laravel 9</span>
+                            <span class="tech-tag">Passport / Sanctum</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">API Resources</span>
+                        </div>
+                        <a href="https://github.com/Mohammed-Alijl/instagram-API" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i>
+                            View on GitHub
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">E-Commerce RESTful API</h3>
+                        <p class="project-description">
+                            A robust and fully documented backend API for e-commerce platforms. Features include product
+                            & category management, wishlist (likes), shopping cart logic, secure checkout, and dynamic
+                            shipping address handling.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Laravel</span>
+                            <span class="tech-tag">PHP 8</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">REST API</span>
+                        </div>
+                        <a href="https://github.com/Mohammed-Alijl/E-commerce-API" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i>
+                            View on GitHub
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Hilwa E-Commerce Dashboard</h3>
+                        <p class="project-description">
+                            A full-featured, multi-language e-commerce admin panel. Designed to manage products,
+                            categories, orders, and users efficiently with a modern, responsive interface built on the
+                            TALL stack.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Laravel 10</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                            <span class="tech-tag">Alpine.js</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                        <a href="https://github.com/Mohammed-Alijl/hilwa_e-commerce" target="_blank"
+                            class="project-link">
+                            <i class="fab fa-github"></i>
+                            View on GitHub
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">InvoiceCore — Billing Dashboard</h3>
+                        <p class="project-description">
+                            A comprehensive invoice and billing management system. Features include tracking payments,
+                            generating reports, multi-role access control, and a fully localized dashboard for financial
+                            management.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Laravel</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">RBAC</span>
+                            <span class="tech-tag">Localization</span>
+                        </div>
+                        <a href="https://github.com/Mohammed-Alijl/InvoiceCore-Billing-Dashboard" target="_blank"
+                            class="project-link">
+                            <i class="fab fa-github"></i>
+                            View on GitHub
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-search-location"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Find-Out App — Service Marketplace</h3>
+                        <p class="project-description">
+                            A bilingual service marketplace platform connecting customers with local providers. Features
+                            a robust RESTful API for mobile clients and a comprehensive web-based admin dashboard with
+                            granular role-based access control.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Laravel 10</span>
+                            <span class="tech-tag">REST API</span>
+                            <span class="tech-tag">Spatie RBAC</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                        </div>
+                        <a href="https://github.com/Mohammed-Alijl/find-out-app" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i>
+                            View on GitHub
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">MBCourses — E-Learning Platform</h3>
+                        <p class="project-description">
+                            A full-featured online learning platform enabling students to browse, purchase, and access
+                            professional training courses. Includes secure authentication, shopping cart functionality,
+                            and a personal learning dashboard.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">PHP (Native)</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Bootstrap 5</span>
+                        </div>
+                        <a href="https://github.com/Mohammed-Alijl/mbcourses" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i>
+                            View on GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="resume" class="section">
+        <div class="container">
+            <h2 class="section-title">Resume</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">Dec 2023 – Present</div>
+                        <h3 class="timeline-title">Backend Developer (Freelance / Project-Based)</h3>
+                        <div class="timeline-company">Independent — Gaza, Palestine</div>
+                        <p class="timeline-description">
+                            Engineering scalable Laravel applications and RESTful APIs for diverse clients.
+                            Managing the full development lifecycle — from requirements analysis through deployment
+                            and post-launch support.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">Aug 2022 – Oct 2023</div>
+                        <h3 class="timeline-title">Backend Developer (Laravel / PHP)</h3>
+                        <div class="timeline-company">Fibars — Software Development Company, Gaza</div>
+                        <p class="timeline-description">
+                            Built and maintained scalable Laravel systems and secure RESTful APIs in real production
+                            environments. Optimized database queries and indexing strategies, reducing execution time
+                            by ~30%. Improved code quality by implementing PHPUnit testing and adhering to SOLID
+                            principles during code reviews.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">Apr 2022 – Aug 2022</div>
+                        <h3 class="timeline-title">Backend Developer Intern</h3>
+                        <div class="timeline-company">Fusion — Internet Service Provider, Gaza</div>
+                        <p class="timeline-description">
+                            Developed core backend modules and RESTful APIs under senior developer supervision.
+                            Resolved complex bugs using Laravel, contributed to database schemas, and integrated
+                            backend logic with responsive frontend interfaces (Blade / Bootstrap).
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">Sep 2019 – Nov 2024</div>
+                        <h3 class="timeline-title">B.Sc. in Software Engineering</h3>
+                        <div class="timeline-company">Al-Azhar University, Gaza (AUG)</div>
+                        <p class="timeline-description">
+                            Graduated with a cumulative average of 86.92% — equivalent to a 3.5/4.0 GPA (Very Good).
+                            Specialized in software engineering with a focus on web development and system design.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">Apr 2023</div>
+                        <h3 class="timeline-title">PHP Laravel Course</h3>
+                        <div class="timeline-company">Gaza Sky Geeks</div>
+                        <p class="timeline-description">
+                            Completed a professional PHP Laravel course with hands-on project work,
+                            deepening expertise in the Laravel ecosystem and modern backend development practices.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="blogs" class="section blogs">
+        <div class="container">
+            <h2 class="section-title">Blog</h2>
+            <div class="blog-cta" style="text-align:center; max-width: 700px; margin: 3rem auto 0;">
+                <div style="font-size: 4rem; margin-bottom: 1.5rem; opacity: 0.6;">✍️</div>
+                <h3>Coming Soon</h3>
+                <p style="margin-top: 1rem; font-size: 1.1rem; color: var(--text-secondary); line-height: 1.8;">
+                    I'm working on writing articles about Laravel development, API design, database optimization,
+                    and backend architecture. Stay tuned — the blog is coming soon!
+                </p>
+                <a href="https://linkedin.com/in/mohammed-alajel" target="_blank" class="cta-button"
+                    style="margin-top: 2rem; display: inline-flex; align-items: center; gap: 0.5rem;">
+                    <i class="fab fa-linkedin"></i>
+                    Follow me on LinkedIn
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Work Together</h3>
+                    <p>
+                        I'm always open to new opportunities and exciting projects.
+                        Whether you need a scalable Laravel backend, a robust RESTful API,
+                        or have an idea you want to bring to life — feel free to reach out!
+                    </p>
+
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span><a href="mailto:moh.wa.2016@gmail.com"
+                                style="color: inherit; text-decoration: none;">Contact Me via Email</a></span>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+972 56 999 7391</span>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Gaza, Palestine</span>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <span><a href="https://linkedin.com/in/mohammed-alajel" target="_blank"
+                                style="color: inherit; text-decoration: none;">linkedin.com/in/mohammed-alajel</a></span>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <span><a href="https://github.com/Mohammed-Alijl" target="_blank"
+                                style="color: inherit; text-decoration: none;">github.com/Mohammed-Alijl</a></span>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="https://github.com/Mohammed-Alijl" target="_blank" class="social-link"><i
+                        class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/mohammed-alajel" target="_blank" class="social-link"><i
+                        class="fab fa-linkedin"></i></a>
+            </div>
+            <p>&copy; 2025 Mohammed Alajel. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>`
+
+</html>
