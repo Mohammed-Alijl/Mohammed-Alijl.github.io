@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce RESTful API · Mohammed Alajel</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/master.css">
+    <link rel="stylesheet" href="../css/project.css">
+</head>
+<body>
+    <div class="progress-bar" id="progressBar"></div>
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+    <div class="particles" id="particles"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo" style="text-decoration:none">MA</a>
+            <ul class="nav-menu">
+                <li><a href="../index.html#home" class="nav-link">Home</a></li>
+                <li><a href="../index.html#about" class="nav-link">About</a></li>
+                <li><a href="../index.html#projects" class="nav-link">Projects</a></li>
+                <li><a href="../index.html#resume" class="nav-link">Resume</a></li>
+                <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i></button>
+            <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <!-- ── Hero ── -->
+    <section class="project-hero">
+        <div class="floating-shapes">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+        <div class="container">
+            <a href="../index.html#projects" class="back-link">
+                <i class="fas fa-arrow-left"></i> Back to Projects
+            </a>
+            <div class="project-hero-grid">
+                <div class="project-hero-content">
+                    <div class="project-hero-badge">
+                        <i class="fas fa-shopping-cart"></i> E-Commerce Backend
+                    </div>
+                    <h1>E-Commerce RESTful API</h1>
+                    <p class="project-tagline">
+                        A robust, fully documented backend API for e-commerce platforms — covering products,
+                        categories, wishlist, shopping cart, secure checkout, and dynamic shipping addresses.
+                    </p>
+                    <div class="project-meta-row">
+                        <span class="meta-badge"><i class="fab fa-laravel"></i> Laravel</span>
+                        <span class="meta-badge"><i class="fab fa-php"></i> PHP 8</span>
+                        <span class="meta-badge"><i class="fas fa-database"></i> MySQL</span>
+                        <span class="meta-badge"><i class="fas fa-server"></i> REST API</span>
+                    </div>
+                    <div class="project-hero-actions">
+                        <a href="https://github.com/Mohammed-Alijl/E-commerce-API" target="_blank" class="btn-primary">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </a>
+                        <a href="../index.html#projects" class="btn-secondary">
+                            <i class="fas fa-th-large"></i> All Projects
+                        </a>
+                    </div>
+                </div>
+                <div class="project-hero-icon-wrap">
+                    <div class="project-hero-icon accent-gradient-1">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Overview ── -->
+    <section class="project-section overview-section">
+        <div class="container">
+            <div class="overview-grid">
+                <div class="overview-text">
+                    <h2 class="project-section-title">Project Overview</h2>
+                    <p class="project-section-subtitle">A complete e-commerce backend, API-first.</p>
+                    <p>This project delivers a complete, production-ready REST API backend for e-commerce
+                        applications. It covers the entire shopping lifecycle — from browsing and filtering products
+                        to placing orders with dynamic shipping destinations.</p>
+                    <p>The API was built with PHP 8 features including named arguments, union types, and readonly
+                        properties to produce cleaner, more expressive code. All endpoints are documented and follow
+                        consistent RESTful conventions with appropriate HTTP status codes.</p>
+                    <p>Security is a first-class concern: authentication uses Laravel Sanctum, write operations
+                        are guarded by Policies, and all inputs are validated through Form Request classes to
+                        prevent injection and malformed data.</p>
+                </div>
+                <div class="overview-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-boxes"></i></div>
+                        <div class="stat-value">Full</div>
+                        <div class="stat-label">Product CRUD</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-shopping-bag"></i></div>
+                        <div class="stat-value">Cart</div>
+                        <div class="stat-label">Checkout Flow</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-shipping-fast"></i></div>
+                        <div class="stat-value">Dynamic</div>
+                        <div class="stat-label">Shipping</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-lock"></i></div>
+                        <div class="stat-value">Sanctum</div>
+                        <div class="stat-label">Auth</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Features ── -->
+    <section class="project-section features-section">
+        <div class="container">
+            <h2 class="project-section-title">Key Features</h2>
+            <p class="project-section-subtitle">Everything a modern e-commerce API needs.</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon accent-gradient-1"><i class="fas fa-boxes"></i></div>
+                    <h4>Product &amp; Category Management</h4>
+                    <p>Full CRUD for products and nested categories with image uploads, pricing,
+                        inventory tracking, and rich attribute support.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon accent-gradient-2"><i class="fas fa-heart"></i></div>
+                    <h4>Wishlist (Likes)</h4>
+                    <p>Users can save products to a personal wishlist. Toggle endpoint returns
+                        the new wishlist state in a single atomic operation.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon accent-gradient-3"><i class="fas fa-shopping-cart"></i></div>
+                    <h4>Shopping Cart</h4>
+                    <p>Add, update quantities, and remove items. Cart is persisted per authenticated
+                        user with real-time subtotal and discount calculations.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon accent-gradient-1"><i class="fas fa-credit-card"></i></div>
+                    <h4>Secure Checkout</h4>
+                    <p>Order placement validates cart contents, applies coupons, reserves inventory,
+                        and creates an immutable order record in a single database transaction.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon accent-gradient-2"><i class="fas fa-map-marker-alt"></i></div>
+                    <h4>Dynamic Shipping Addresses</h4>
+                    <p>Users manage multiple shipping addresses. At checkout, they select from saved
+                        addresses or add a new one — all validated against country/city data.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon accent-gradient-3"><i class="fas fa-filter"></i></div>
+                    <h4>Advanced Filtering &amp; Search</h4>
+                    <p>Product listing endpoint supports price range, category, rating, and keyword
+                        filters with cursor-based pagination for high-performance browsing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Tech Stack ── -->
+    <section class="project-section tech-section">
+        <div class="container">
+            <h2 class="project-section-title">Tech Stack</h2>
+            <p class="project-section-subtitle">Modern PHP 8 and Laravel for a robust API backend.</p>
+            <div class="tech-cards-grid">
+                <div class="tech-card">
+                    <i class="fab fa-laravel"></i>
+                    <div class="tech-card-name">Laravel</div>
+                    <div class="tech-card-role">Core Framework</div>
+                </div>
+                <div class="tech-card">
+                    <i class="fab fa-php"></i>
+                    <div class="tech-card-name">PHP 8</div>
+                    <div class="tech-card-role">Runtime Language</div>
+                </div>
+                <div class="tech-card">
+                    <i class="fas fa-database"></i>
+                    <div class="tech-card-name">MySQL</div>
+                    <div class="tech-card-role">Database</div>
+                </div>
+                <div class="tech-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <div class="tech-card-name">Sanctum</div>
+                    <div class="tech-card-role">API Auth</div>
+                </div>
+                <div class="tech-card">
+                    <i class="fas fa-exchange-alt"></i>
+                    <div class="tech-card-name">API Resources</div>
+                    <div class="tech-card-role">Response Shaping</div>
+                </div>
+                <div class="tech-card">
+                    <i class="fab fa-git-alt"></i>
+                    <div class="tech-card-name">Git / GitHub</div>
+                    <div class="tech-card-role">Version Control</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Architecture ── -->
+    <section class="project-section architecture-section">
+        <div class="container">
+            <h2 class="project-section-title">Architecture Highlights</h2>
+            <p class="project-section-subtitle">Design decisions that keep the API robust and maintainable.</p>
+            <div class="arch-grid">
+                <ul class="arch-list">
+                    <li>
+                        <div class="arch-icon"><i class="fas fa-lock"></i></div>
+                        <div class="arch-text">
+                            <strong>Transactional Checkout</strong>
+                            <span>The entire checkout flow — inventory reservation, order creation, and
+                                cart clearing — runs inside a single database transaction to ensure
+                                data consistency under concurrent load.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="arch-icon"><i class="fas fa-check-circle"></i></div>
+                        <div class="arch-text">
+                            <strong>Form Request Validation</strong>
+                            <span>Every endpoint has a dedicated Form Request class that validates input
+                                before the controller runs — keeping controller methods clean and single-purpose.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="arch-icon"><i class="fas fa-filter"></i></div>
+                        <div class="arch-text">
+                            <strong>Cursor Pagination</strong>
+                            <span>Product listing uses cursor-based pagination instead of offset/limit,
+                                making deep page navigation efficient regardless of catalogue size.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="arch-icon"><i class="fas fa-shield-alt"></i></div>
+                        <div class="arch-text">
+                            <strong>Policy-Guarded Writes</strong>
+                            <span>All write endpoints (update/delete) are protected by Laravel Policies
+                                ensuring users can only modify their own resources.</span>
+                        </div>
+                    </li>
+                </ul>
+                <div class="code-block">
+                    <div class="code-block-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="code-block-title">CheckoutService.php</span>
+                    </div>
+                    <pre><span class="code-comment">// Atomic transactional checkout</span>
+<span class="code-keyword">class</span> <span class="code-class">CheckoutService</span>
+{
+    <span class="code-keyword">public function</span> <span class="code-method">placeOrder</span>(
+        <span class="code-class">User</span> <span class="code-param">$user</span>,
+        <span class="code-class">Address</span> <span class="code-param">$address</span>
+    ): <span class="code-class">Order</span> {
+        <span class="code-keyword">return</span> <span class="code-class">DB</span>::<span class="code-method">transaction</span>(
+            <span class="code-keyword">function</span> () <span class="code-keyword">use</span> (
+                <span class="code-param">$user</span>, <span class="code-param">$address</span>
+            ) {
+                <span class="code-param">$order</span> = <span class="code-param">$user</span>
+                    -&gt;orders()-&gt;<span class="code-method">create</span>([
+                        <span class="code-string">'address_id'</span> =&gt; <span class="code-param">$address</span>-&gt;id,
+                        <span class="code-string">'total'</span>      =&gt; <span class="code-param">$user</span>
+                            -&gt;<span class="code-method">cartTotal</span>(),
+                    ]);
+                <span class="code-param">$this</span>-&gt;<span class="code-method">transferCartToOrder</span>(
+                    <span class="code-param">$user</span>, <span class="code-param">$order</span>
+                );
+                <span class="code-keyword">return</span> <span class="code-param">$order</span>;
+            }
+        );
+    }
+}</pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── CTA ── -->
+    <section class="project-cta-section">
+        <div class="container">
+            <h2>Explore the Source Code</h2>
+            <p>Dive into the full API — transactional checkout, cursor pagination, and clean
+                Laravel patterns powering a production e-commerce backend.</p>
+            <div class="cta-buttons">
+                <a href="https://github.com/Mohammed-Alijl/E-commerce-API" target="_blank" class="btn-primary">
+                    <i class="fab fa-github"></i> View on GitHub
+                </a>
+                <a href="../index.html#contact" class="btn-secondary">
+                    <i class="fas fa-envelope"></i> Get In Touch
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── More Projects ── -->
+    <section class="project-section more-projects-section">
+        <div class="container">
+            <h2 class="project-section-title">More Projects</h2>
+            <p class="project-section-subtitle">Explore other work from my portfolio.</p>
+            <div class="more-projects-grid">
+                <a href="hilwa.html" class="mini-project-card">
+                    <div class="mini-project-banner accent-gradient-3">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <div class="mini-project-info">
+                        <h4>Hilwa E-Commerce Dashboard</h4>
+                        <p>Multi-language TALL stack e-commerce admin panel.</p>
+                        <div class="mini-project-arrow">View project <i class="fas fa-arrow-right"></i></div>
+                    </div>
+                </a>
+                <a href="instagram-api.html" class="mini-project-card">
+                    <div class="mini-project-banner accent-gradient-2">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <div class="mini-project-info">
+                        <h4>Instagram Clone API</h4>
+                        <p>Production-ready Laravel REST API consumed by a Flutter mobile app.</p>
+                        <div class="mini-project-arrow">View project <i class="fas fa-arrow-right"></i></div>
+                    </div>
+                </a>
+                <a href="invoicecore.html" class="mini-project-card">
+                    <div class="mini-project-banner accent-gradient-2">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                    </div>
+                    <div class="mini-project-info">
+                        <h4>InvoiceCore — Billing Dashboard</h4>
+                        <p>Invoice and billing management with RBAC and financial reports.</p>
+                        <div class="mini-project-arrow">View project <i class="fas fa-arrow-right"></i></div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="https://github.com/Mohammed-Alijl" target="_blank" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/mohammed-alajel" target="_blank" class="social-link"><i class="fab fa-linkedin"></i></a>
+            </div>
+            <p>&copy; 2025 Mohammed Alajel. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop"><i class="fas fa-arrow-up"></i></button>
+    <script src="../js/project.js"></script>
+</body>
+</html>

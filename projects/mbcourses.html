@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MBCourses — E-Learning Platform · Mohammed Alajel</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/master.css">
+    <link rel="stylesheet" href="../css/project.css">
+</head>
+<body>
+    <div class="progress-bar" id="progressBar"></div>
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+    <div class="particles" id="particles"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo" style="text-decoration:none">MA</a>
+            <ul class="nav-menu">
+                <li><a href="../index.html#home" class="nav-link">Home</a></li>
+                <li><a href="../index.html#about" class="nav-link">About</a></li>
+                <li><a href="../index.html#projects" class="nav-link">Projects</a></li>
+                <li><a href="../index.html#resume" class="nav-link">Resume</a></li>
+                <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i></button>
+            <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <!-- ── Hero ── -->
+    <section class="project-hero">
+        <div class="floating-shapes">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+        <div class="container">
+            <a href="../index.html#projects" class="back-link">
+                <i class="fas fa-arrow-left"></i> Back to Projects
+            </a>
+            <div class="project-hero-grid">
+                <div class="project-hero-content">
+                    <div class="project-hero-badge">
+                        <i class="fas fa-chalkboard-teacher"></i> E-Learning Platform
+                    </div>
+                    <h1>MBCourses — E-Learning Platform</h1>
+                    <p class="project-tagline">
+                        A fully custom e-learning platform built on native PHP — allowing students to browse,
+                        purchase, and progress through online courses with a clean personal learning dashboard.
+                    </p>
+                    <div class="project-meta-row">
+                        <span class="meta-badge"><i class="fab fa-php"></i> PHP (Native)</span>
+                        <span class="meta-badge"><i class="fas fa-database"></i> MySQL</span>
+                        <span class="meta-badge"><i class="fab fa-js-square"></i> JavaScript</span>
+                        <span class="meta-badge"><i class="fab fa-bootstrap"></i> Bootstrap 5</span>
+                    </div>
+                    <div class="project-hero-actions">
+                        <a href="https://github.com/Mohammed-Alijl/mbcourses" target="_blank" class="btn-primary">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </a>
+                        <a href="../index.html#projects" class="btn-secondary">
+                            <i class="fas fa-th-large"></i> All Projects
+                        </a>
+                    </div>
+                </div>
+                <div class="project-hero-icon-wrap">
+                    <div class="project-hero-icon accent-gradient-3">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Overview ── -->
+    <section class="project-section overview-section">
+        <div class="container">
+            <div class="overview-grid">
+                <div class="overview-text">
+                    <h2 class="project-section-title">Project Overview</h2>
+                    <p class="project-section-subtitle">A custom e-learning platform built from the ground up.</p>
+                    <p>MBCourses is an e-learning platform built entirely with native PHP — no frameworks — to
+                        demonstrate a deep understanding of core web development fundamentals. It supports course
+                        browsing, purchasing, and learning progress tracking in a clean, student-friendly interface.</p>
+                    <p>Students browse a catalogue of courses organised by category, add courses to a shopping cart,
+                        and check out with a secure payment flow. After purchase, courses are unlocked in the
+                        personal learning dashboard where progress is tracked per lesson.</p>
+                    <p>The platform demonstrates architecture discipline without framework scaffolding — custom
+                        routing, session management, query builders, and templating were all implemented from scratch,
+                        showcasing foundational PHP mastery.</p>
+                </div>
+                <div class="overview-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-code"></i></div>
+                        <div class="stat-value">Native</div>
+                        <div class="stat-label">PHP (No Framework)</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-shopping-cart"></i></div>
+                        <div class="stat-value">Cart</div>
+                        <div class="stat-label">Purchase System</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-chart-line"></i></div>
+                        <div class="stat-value">Progress</div>
+                        <div class="stat-label">Tracking</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-users"></i></div>
+                        <div class="stat-value">Auth</div>
+                        <div class="stat-label">Secure Login</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Features ── -->
+    <section class="project-section features-section">
+        <div class="container">
+            <h2 class="project-section-title">Key Features</h2>
+            <p class="project-section-subtitle">Everything a learner needs, no framework required.</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon accent-gradient-3"><i class="fas fa-th-large"></i></div>
+                    <h4>Course Catalogue</h4>
+                    <p>Browse courses by category, search by title or instructor, and preview
+                        course content before purchasing.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon accent-gradient-1"><i class="fas fa-shopping-cart"></i></div>
+                    <h4>Cart &amp; Purchase System</h4>
+                    <p>Add multiple courses to cart with persistent session storage. Secure
+                        checkout calculates totals and processes enrolment atomically.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon accent-gradient-2"><i class="fas fa-user-lock"></i></div>
+                    <h4>Secure Authentication</h4>
+                    <p>Custom registration, login, and session management built from scratch
+                        with hashed passwords and CSRF token protection.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon accent-gradient-3"><i class="fas fa-tachometer-alt"></i></div>
+                    <h4>Personal Learning Dashboard</h4>
+                    <p>Each student has a dashboard showing enrolled courses, lesson completion
+                        status, and overall progress percentages.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon accent-gradient-1"><i class="fas fa-chart-line"></i></div>
+                    <h4>Progress Tracking</h4>
+                    <p>Students mark lessons complete and the system calculates per-course
+                        progress in real time, persisted to the database.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon accent-gradient-2"><i class="fas fa-users-cog"></i></div>
+                    <h4>Admin Panel</h4>
+                    <p>Administrators manage course content, enrolments, categories, and
+                        student accounts through a dedicated admin interface.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Tech Stack ── -->
+    <section class="project-section tech-section">
+        <div class="container">
+            <h2 class="project-section-title">Tech Stack</h2>
+            <p class="project-section-subtitle">Built from scratch to demonstrate core fundamentals.</p>
+            <div class="tech-cards-grid">
+                <div class="tech-card">
+                    <i class="fab fa-php"></i>
+                    <div class="tech-card-name">PHP (Native)</div>
+                    <div class="tech-card-role">Core Language</div>
+                </div>
+                <div class="tech-card">
+                    <i class="fas fa-database"></i>
+                    <div class="tech-card-name">MySQL</div>
+                    <div class="tech-card-role">Database</div>
+                </div>
+                <div class="tech-card">
+                    <i class="fab fa-js-square"></i>
+                    <div class="tech-card-name">JavaScript</div>
+                    <div class="tech-card-role">Frontend Logic</div>
+                </div>
+                <div class="tech-card">
+                    <i class="fab fa-bootstrap"></i>
+                    <div class="tech-card-name">Bootstrap 5</div>
+                    <div class="tech-card-role">UI Framework</div>
+                </div>
+                <div class="tech-card">
+                    <i class="fab fa-html5"></i>
+                    <div class="tech-card-name">HTML5 / CSS3</div>
+                    <div class="tech-card-role">Markup &amp; Styles</div>
+                </div>
+                <div class="tech-card">
+                    <i class="fab fa-git-alt"></i>
+                    <div class="tech-card-name">Git / GitHub</div>
+                    <div class="tech-card-role">Version Control</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Architecture ── -->
+    <section class="project-section architecture-section">
+        <div class="container">
+            <h2 class="project-section-title">Architecture Highlights</h2>
+            <p class="project-section-subtitle">Framework-free patterns that show PHP fundamentals mastery.</p>
+            <div class="arch-grid">
+                <ul class="arch-list">
+                    <li>
+                        <div class="arch-icon"><i class="fas fa-route"></i></div>
+                        <div class="arch-text">
+                            <strong>Custom Router</strong>
+                            <span>A hand-built router maps URL patterns to controller actions via a
+                                single-entry <code>index.php</code> — demonstrating the Front Controller
+                                pattern without framework magic.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="arch-icon"><i class="fas fa-database"></i></div>
+                        <div class="arch-text">
+                            <strong>PDO Query Builder</strong>
+                            <span>A lightweight query builder wraps PDO with prepared statements throughout
+                                — zero string interpolation in SQL, preventing SQL injection by design.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="arch-icon"><i class="fas fa-layer-group"></i></div>
+                        <div class="arch-text">
+                            <strong>MVC Structure</strong>
+                            <span>Models, Views, and Controllers are separated into distinct folders,
+                                enforcing separation of concerns without a framework's scaffolding.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="arch-icon"><i class="fas fa-lock"></i></div>
+                        <div class="arch-text">
+                            <strong>Session-based CSRF Protection</strong>
+                            <span>Every form generates and validates a CSRF token stored in session,
+                                preventing cross-site request forgery attacks without middleware.</span>
+                        </div>
+                    </li>
+                </ul>
+                <div class="code-block">
+                    <div class="code-block-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="code-block-title">Router.php</span>
+                    </div>
+                    <pre><span class="code-comment">// Custom front-controller router</span>
+<span class="code-keyword">class</span> <span class="code-class">Router</span>
+{
+    <span class="code-keyword">private</span> <span class="code-class">array</span> <span class="code-param">$routes</span> = [];
+
+    <span class="code-keyword">public function</span> <span class="code-method">get</span>(
+        <span class="code-class">string</span> <span class="code-param">$pattern</span>,
+        <span class="code-class">callable</span> <span class="code-param">$handler</span>
+    ): <span class="code-class">static</span> {
+        <span class="code-param">$this</span>-&gt;routes[<span class="code-string">'GET'</span>][<span class="code-param">$pattern</span>]
+            = <span class="code-param">$handler</span>;
+        <span class="code-keyword">return</span> <span class="code-param">$this</span>;
+    }
+
+    <span class="code-keyword">public function</span> <span class="code-method">dispatch</span>(
+        <span class="code-class">string</span> <span class="code-param">$method</span>,
+        <span class="code-class">string</span> <span class="code-param">$uri</span>
+    ): <span class="code-keyword">void</span> {
+        <span class="code-keyword">foreach</span> (
+            <span class="code-param">$this</span>-&gt;routes[<span class="code-param">$method</span>] ?? []
+            <span class="code-keyword">as</span> <span class="code-param">$pattern</span> =&gt; <span class="code-param">$handler</span>
+        ) {
+            <span class="code-keyword">if</span> (<span class="code-method">preg_match</span>(<span class="code-param">$pattern</span>, <span class="code-param">$uri</span>, <span class="code-param">$m</span>))
+                <span class="code-keyword">return</span> (<span class="code-param">$handler</span>)(<span class="code-param">$m</span>);
+        }
+        <span class="code-method">http_response_code</span>(404);
+    }
+}</pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── CTA ── -->
+    <section class="project-cta-section">
+        <div class="container">
+            <h2>Explore the Source Code</h2>
+            <p>See how a full e-learning platform is built from pure PHP — custom routing, PDO query
+                building, and MVC architecture without any framework dependency.</p>
+            <div class="cta-buttons">
+                <a href="https://github.com/Mohammed-Alijl/mbcourses" target="_blank" class="btn-primary">
+                    <i class="fab fa-github"></i> View on GitHub
+                </a>
+                <a href="../index.html#contact" class="btn-secondary">
+                    <i class="fas fa-envelope"></i> Get In Touch
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── More Projects ── -->
+    <section class="project-section more-projects-section">
+        <div class="container">
+            <h2 class="project-section-title">More Projects</h2>
+            <p class="project-section-subtitle">Explore other work from my portfolio.</p>
+            <div class="more-projects-grid">
+                <a href="educore.html" class="mini-project-card">
+                    <div class="mini-project-banner accent-gradient-1">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="mini-project-info">
+                        <h4>EduCore ERP &amp; LMS</h4>
+                        <p>Enterprise-grade school ERP with Zoom integration, built on Laravel 12.</p>
+                        <div class="mini-project-arrow">View project <i class="fas fa-arrow-right"></i></div>
+                    </div>
+                </a>
+                <a href="connecthub.html" class="mini-project-card">
+                    <div class="mini-project-banner accent-gradient-3">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="mini-project-info">
+                        <h4>ConnectHub — Social Platform</h4>
+                        <p>Full-stack Laravel social network with real-time notifications.</p>
+                        <div class="mini-project-arrow">View project <i class="fas fa-arrow-right"></i></div>
+                    </div>
+                </a>
+                <a href="ecommerce-api.html" class="mini-project-card">
+                    <div class="mini-project-banner accent-gradient-1">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <div class="mini-project-info">
+                        <h4>E-Commerce RESTful API</h4>
+                        <p>Full-featured Laravel backend API with cart and checkout flow.</p>
+                        <div class="mini-project-arrow">View project <i class="fas fa-arrow-right"></i></div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="https://github.com/Mohammed-Alijl" target="_blank" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/mohammed-alajel" target="_blank" class="social-link"><i class="fab fa-linkedin"></i></a>
+            </div>
+            <p>&copy; 2025 Mohammed Alajel. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop"><i class="fas fa-arrow-up"></i></button>
+    <script src="../js/project.js"></script>
+</body>
+</html>
