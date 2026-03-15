@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aqar — Real Estate Platform · Mohammed Alajel</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/master.css">
+    <link rel="stylesheet" href="../css/project.css">
+</head>
+<body>
+    <div class="progress-bar" id="progressBar"></div>
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+    <div class="particles" id="particles"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo" style="text-decoration:none">MA</a>
+            <ul class="nav-menu">
+                <li><a href="../index.html#home" class="nav-link">Home</a></li>
+                <li><a href="../index.html#about" class="nav-link">About</a></li>
+                <li><a href="../index.html#projects" class="nav-link">Projects</a></li>
+                <li><a href="../index.html#resume" class="nav-link">Resume</a></li>
+                <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i></button>
+            <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <!-- ── Hero ── -->
+    <section class="project-hero">
+        <div class="floating-shapes">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+        <div class="container">
+            <a href="../index.html#projects" class="back-link">
+                <i class="fas fa-arrow-left"></i> Back to Projects
+            </a>
+            <div class="project-hero-grid">
+                <div class="project-hero-content">
+                    <div class="project-hero-badge">
+                        <i class="fas fa-home"></i> Real Estate Technology
+                    </div>
+                    <h1>Aqar — Real Estate Platform</h1>
+                    <p class="project-tagline">
+                        A full-featured real estate application enabling users to browse, filter, and list properties
+                        — backed by a powerful admin dashboard for managing listings, users, and analytics.
+                    </p>
+                    <div class="project-meta-row">
+                        <span class="meta-badge"><i class="fab fa-laravel"></i> Laravel</span>
+                        <span class="meta-badge"><i class="fas fa-database"></i> MySQL</span>
+                        <span class="meta-badge"><i class="fas fa-server"></i> REST API</span>
+                        <span class="meta-badge"><i class="fab fa-bootstrap"></i> Bootstrap 5</span>
+                    </div>
+                    <div class="project-hero-actions">
+                        <a href="https://github.com/Mohammed-Alijl/aqar" target="_blank" class="btn-primary">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </a>
+                        <a href="../index.html#projects" class="btn-secondary">
+                            <i class="fas fa-th-large"></i> All Projects
+                        </a>
+                    </div>
+                </div>
+                <div class="project-hero-icon-wrap">
+                    <div class="project-hero-icon accent-gradient-2">
+                        <i class="fas fa-home"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Overview ── -->
+    <section class="project-section overview-section">
+        <div class="container">
+            <div class="overview-grid">
+                <div class="overview-text">
+                    <h2 class="project-section-title">Project Overview</h2>
+                    <p class="project-section-subtitle">Simplifying property discovery and management.</p>
+                    <p>Aqar is a full-featured real estate web platform built with Laravel. It bridges the gap between
+                        property seekers and listers by providing an intuitive browsing experience paired with a
+                        comprehensive admin back-office for day-to-day management.</p>
+                    <p>Users can search properties by location, type, price range, and amenities using a powerful
+                        filter engine. Authenticated users can save favourite listings, submit enquiry forms, and track
+                        their listed properties through a personal dashboard.</p>
+                    <p>Administrators gain full visibility into listings, user activity, and platform analytics —
+                        with the ability to approve or reject listings, manage featured properties, and respond to
+                        enquiries from a centralised dashboard.</p>
+                </div>
+                <div class="overview-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-search"></i></div>
+                        <div class="stat-value">Advanced</div>
+                        <div class="stat-label">Search &amp; Filter</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-tachometer-alt"></i></div>
+                        <div class="stat-value">Admin</div>
+                        <div class="stat-label">Dashboard</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-server"></i></div>
+                        <div class="stat-value">REST</div>
+                        <div class="stat-label">API Layer</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-mobile-alt"></i></div>
+                        <div class="stat-value">100%</div>
+                        <div class="stat-label">Responsive</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Features ── -->
+    <section class="project-section features-section">
+        <div class="container">
+            <h2 class="project-section-title">Key Features</h2>
+            <p class="project-section-subtitle">Everything needed to run a modern real estate platform.</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon accent-gradient-2"><i class="fas fa-search"></i></div>
+                    <h4>Advanced Property Search</h4>
+                    <p>Multi-criteria search engine supporting location, type, price range, number of rooms,
+                        area, and custom amenity filters.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon accent-gradient-1"><i class="fas fa-images"></i></div>
+                    <h4>Rich Media Listings</h4>
+                    <p>Property listings support multiple high-resolution images, virtual tour links, floor
+                        plans, and detailed specification sheets.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon accent-gradient-3"><i class="fas fa-tachometer-alt"></i></div>
+                    <h4>Admin Dashboard</h4>
+                    <p>Full back-office panel for listing approvals, user management, featured property
+                        promotions, and site-wide analytics.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon accent-gradient-2"><i class="fas fa-user-circle"></i></div>
+                    <h4>User Profiles &amp; Auth</h4>
+                    <p>Secure registration and login with email verification. Users manage their listed and
+                        saved properties through a personal dashboard.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon accent-gradient-1"><i class="fas fa-envelope-open-text"></i></div>
+                    <h4>Enquiry System</h4>
+                    <p>Interested buyers or renters can submit enquiries directly from a listing. Owners
+                        and admins receive notifications and can respond in-platform.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon accent-gradient-3"><i class="fas fa-server"></i></div>
+                    <h4>RESTful API</h4>
+                    <p>A full REST API exposes listings, categories, and search endpoints — ready for
+                        integration with mobile applications or third-party services.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Tech Stack ── -->
+    <section class="project-section tech-section">
+        <div class="container">
+            <h2 class="project-section-title">Tech Stack</h2>
+            <p class="project-section-subtitle">Reliable tools for a production-ready platform.</p>
+            <div class="tech-cards-grid">
+                <div class="tech-card">
+                    <i class="fab fa-laravel"></i>
+                    <div class="tech-card-name">Laravel</div>
+                    <div class="tech-card-role">Core Framework</div>
+                </div>
+                <div class="tech-card">
+                    <i class="fab fa-php"></i>
+                    <div class="tech-card-name">PHP 8</div>
+                    <div class="tech-card-role">Runtime Language</div>
+                </div>
+                <div class="tech-card">
+                    <i class="fas fa-database"></i>
+                    <div class="tech-card-name">MySQL</div>
+                    <div class="tech-card-role">Database</div>
+                </div>
+                <div class="tech-card">
+                    <i class="fas fa-server"></i>
+                    <div class="tech-card-name">REST API</div>
+                    <div class="tech-card-role">API Layer</div>
+                </div>
+                <div class="tech-card">
+                    <i class="fab fa-bootstrap"></i>
+                    <div class="tech-card-name">Bootstrap 5</div>
+                    <div class="tech-card-role">UI Framework</div>
+                </div>
+                <div class="tech-card">
+                    <i class="fab fa-git-alt"></i>
+                    <div class="tech-card-name">Git / GitHub</div>
+                    <div class="tech-card-role">Version Control</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Architecture ── -->
+    <section class="project-section architecture-section">
+        <div class="container">
+            <h2 class="project-section-title">Architecture Highlights</h2>
+            <p class="project-section-subtitle">Design decisions that keep the platform maintainable and fast.</p>
+            <div class="arch-grid">
+                <ul class="arch-list">
+                    <li>
+                        <div class="arch-icon"><i class="fas fa-filter"></i></div>
+                        <div class="arch-text">
+                            <strong>Query Scope Pattern</strong>
+                            <span>Complex property filters are encapsulated in Eloquent query scopes, keeping
+                                controller code clean and filters reusable across contexts.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="arch-icon"><i class="fas fa-image"></i></div>
+                        <div class="arch-text">
+                            <strong>Media Management</strong>
+                            <span>Property images are stored via Laravel's filesystem abstraction, supporting
+                                both local disk and cloud storage backends without code changes.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="arch-icon"><i class="fas fa-shield-alt"></i></div>
+                        <div class="arch-text">
+                            <strong>Policy-Based Authorization</strong>
+                            <span>Listing ownership is enforced through Laravel Policies — only the
+                                listing owner or an admin can edit or delete a property.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="arch-icon"><i class="fas fa-server"></i></div>
+                        <div class="arch-text">
+                            <strong>API Resource Transformation</strong>
+                            <span>API responses are shaped by dedicated Resource classes, ensuring consistent
+                                data contracts regardless of internal model changes.</span>
+                        </div>
+                    </li>
+                </ul>
+                <div class="code-block">
+                    <div class="code-block-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="code-block-title">PropertyFilter.php</span>
+                    </div>
+                    <pre><span class="code-comment">// Chainable query scope filter</span>
+<span class="code-keyword">class</span> <span class="code-class">Property</span> <span class="code-keyword">extends</span> <span class="code-class">Model</span>
+{
+    <span class="code-keyword">public function</span> <span class="code-method">scopeFilter</span>(
+        <span class="code-param">$query</span>, <span class="code-class">array</span> <span class="code-param">$filters</span>
+    ) {
+        <span class="code-keyword">return</span> <span class="code-param">$query</span>
+            -&gt;<span class="code-method">when</span>(<span class="code-param">$filters</span>[<span class="code-string">'type'</span>] ?? <span class="code-keyword">null</span>,
+                <span class="code-keyword">fn</span>(<span class="code-param">$q</span>, <span class="code-param">$v</span>) =&gt;
+                    <span class="code-param">$q</span>-&gt;<span class="code-method">where</span>(<span class="code-string">'type'</span>, <span class="code-param">$v</span>)
+            )
+            -&gt;<span class="code-method">when</span>(<span class="code-param">$filters</span>[<span class="code-string">'max_price'</span>] ?? <span class="code-keyword">null</span>,
+                <span class="code-keyword">fn</span>(<span class="code-param">$q</span>, <span class="code-param">$v</span>) =&gt;
+                    <span class="code-param">$q</span>-&gt;<span class="code-method">where</span>(<span class="code-string">'price'</span>, <span class="code-string">'&lt;='</span>, <span class="code-param">$v</span>)
+            )
+            -&gt;<span class="code-method">when</span>(<span class="code-param">$filters</span>[<span class="code-string">'city'</span>] ?? <span class="code-keyword">null</span>,
+                <span class="code-keyword">fn</span>(<span class="code-param">$q</span>, <span class="code-param">$v</span>) =&gt;
+                    <span class="code-param">$q</span>-&gt;<span class="code-method">where</span>(<span class="code-string">'city'</span>, <span class="code-param">$v</span>)
+            );
+    }
+}</pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── CTA ── -->
+    <section class="project-cta-section">
+        <div class="container">
+            <h2>Explore the Source Code</h2>
+            <p>Browse the full Laravel codebase, review the database schema, and see how a real estate
+                platform is built from the ground up.</p>
+            <div class="cta-buttons">
+                <a href="https://github.com/Mohammed-Alijl/aqar" target="_blank" class="btn-primary">
+                    <i class="fab fa-github"></i> View on GitHub
+                </a>
+                <a href="../index.html#contact" class="btn-secondary">
+                    <i class="fas fa-envelope"></i> Get In Touch
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── More Projects ── -->
+    <section class="project-section more-projects-section">
+        <div class="container">
+            <h2 class="project-section-title">More Projects</h2>
+            <p class="project-section-subtitle">Explore other work from my portfolio.</p>
+            <div class="more-projects-grid">
+                <a href="educore.html" class="mini-project-card">
+                    <div class="mini-project-banner accent-gradient-1">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="mini-project-info">
+                        <h4>EduCore ERP &amp; LMS</h4>
+                        <p>Enterprise school management with Zoom integration and Clean Architecture.</p>
+                        <div class="mini-project-arrow">View project <i class="fas fa-arrow-right"></i></div>
+                    </div>
+                </a>
+                <a href="connecthub.html" class="mini-project-card">
+                    <div class="mini-project-banner accent-gradient-3">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="mini-project-info">
+                        <h4>ConnectHub — Social Platform</h4>
+                        <p>Laravel social network with posts, messaging, and real-time notifications.</p>
+                        <div class="mini-project-arrow">View project <i class="fas fa-arrow-right"></i></div>
+                    </div>
+                </a>
+                <a href="hilwa.html" class="mini-project-card">
+                    <div class="mini-project-banner accent-gradient-3">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <div class="mini-project-info">
+                        <h4>Hilwa E-Commerce Dashboard</h4>
+                        <p>Multi-language TALL stack e-commerce admin panel.</p>
+                        <div class="mini-project-arrow">View project <i class="fas fa-arrow-right"></i></div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="https://github.com/Mohammed-Alijl" target="_blank" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/mohammed-alajel" target="_blank" class="social-link"><i class="fab fa-linkedin"></i></a>
+            </div>
+            <p>&copy; 2025 Mohammed Alajel. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop"><i class="fas fa-arrow-up"></i></button>
+    <script src="../js/project.js"></script>
+</body>
+</html>

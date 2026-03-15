@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hilwa E-Commerce Dashboard · Mohammed Alajel</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/master.css">
+    <link rel="stylesheet" href="../css/project.css">
+</head>
+<body>
+    <div class="progress-bar" id="progressBar"></div>
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+    <div class="particles" id="particles"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo" style="text-decoration:none">MA</a>
+            <ul class="nav-menu">
+                <li><a href="../index.html#home" class="nav-link">Home</a></li>
+                <li><a href="../index.html#about" class="nav-link">About</a></li>
+                <li><a href="../index.html#projects" class="nav-link">Projects</a></li>
+                <li><a href="../index.html#resume" class="nav-link">Resume</a></li>
+                <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i></button>
+            <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <!-- ── Hero ── -->
+    <section class="project-hero">
+        <div class="floating-shapes">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+        <div class="container">
+            <a href="../index.html#projects" class="back-link">
+                <i class="fas fa-arrow-left"></i> Back to Projects
+            </a>
+            <div class="project-hero-grid">
+                <div class="project-hero-content">
+                    <div class="project-hero-badge">
+                        <i class="fas fa-store"></i> E-Commerce Admin Panel
+                    </div>
+                    <h1>Hilwa E-Commerce Dashboard</h1>
+                    <p class="project-tagline">
+                        A full-featured, multi-language e-commerce admin panel built on the TALL stack —
+                        designed to manage products, categories, orders, and users with a modern,
+                        reactive, fully responsive interface.
+                    </p>
+                    <div class="project-meta-row">
+                        <span class="meta-badge"><i class="fab fa-laravel"></i> Laravel 10</span>
+                        <span class="meta-badge"><i class="fas fa-wind"></i> Tailwind CSS</span>
+                        <span class="meta-badge"><i class="fas fa-mountain"></i> Alpine.js</span>
+                        <span class="meta-badge"><i class="fas fa-database"></i> MySQL</span>
+                    </div>
+                    <div class="project-hero-actions">
+                        <a href="https://github.com/Mohammed-Alijl/hilwa_e-commerce" target="_blank" class="btn-primary">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </a>
+                        <a href="../index.html#projects" class="btn-secondary">
+                            <i class="fas fa-th-large"></i> All Projects
+                        </a>
+                    </div>
+                </div>
+                <div class="project-hero-icon-wrap">
+                    <div class="project-hero-icon accent-gradient-3">
+                        <i class="fas fa-store"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Overview ── -->
+    <section class="project-section overview-section">
+        <div class="container">
+            <div class="overview-grid">
+                <div class="overview-text">
+                    <h2 class="project-section-title">Project Overview</h2>
+                    <p class="project-section-subtitle">Modern TALL stack admin panel for e-commerce management.</p>
+                    <p>Hilwa is a comprehensive e-commerce admin dashboard built entirely on the TALL stack
+                        (Tailwind CSS, Alpine.js, Laravel 10, Livewire) — delivering a reactive, SPA-like
+                        experience without leaving the Laravel ecosystem.</p>
+                    <p>Administrators can manage the full product catalogue with categories, pricing, inventory,
+                        and media uploads. Orders flow through configurable status pipelines, and user accounts
+                        can be managed with individual access controls.</p>
+                    <p>Full bilingual support (Arabic/English) is built-in via Laravel's localisation system,
+                        with automatic RTL layout switching for Arabic — making Hilwa suitable for the Middle
+                        East market without additional configuration.</p>
+                </div>
+                <div class="overview-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-language"></i></div>
+                        <div class="stat-value">i18n</div>
+                        <div class="stat-label">Multi-Language</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-bolt"></i></div>
+                        <div class="stat-value">TALL</div>
+                        <div class="stat-label">Reactive Stack</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-boxes"></i></div>
+                        <div class="stat-value">Full</div>
+                        <div class="stat-label">Product CRUD</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-mobile-alt"></i></div>
+                        <div class="stat-value">RTL</div>
+                        <div class="stat-label">Arabic Support</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Features ── -->
+    <section class="project-section features-section">
+        <div class="container">
+            <h2 class="project-section-title">Key Features</h2>
+            <p class="project-section-subtitle">Everything a growing e-commerce team needs.</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon accent-gradient-3"><i class="fas fa-boxes"></i></div>
+                    <h4>Product Management</h4>
+                    <p>Full product CRUD with multi-image upload, variant support, pricing, stock levels,
+                        and SEO-friendly slug generation.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon accent-gradient-1"><i class="fas fa-sitemap"></i></div>
+                    <h4>Category Management</h4>
+                    <p>Hierarchical product categories with drag-and-drop ordering, featured category
+                        banners, and nested subcategory support.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon accent-gradient-2"><i class="fas fa-clipboard-list"></i></div>
+                    <h4>Order Management</h4>
+                    <p>Full order lifecycle — pending, processing, shipped, delivered, cancelled — with
+                        status pipelines, order notes, and customer notifications.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon accent-gradient-3"><i class="fas fa-users-cog"></i></div>
+                    <h4>User Management</h4>
+                    <p>View and manage customer accounts, ban/unban users, review purchase history,
+                        and export user data for CRM integrations.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon accent-gradient-1"><i class="fas fa-language"></i></div>
+                    <h4>Multi-Language (i18n)</h4>
+                    <p>Full Arabic/English localisation with automatic RTL layout for Arabic,
+                        using Laravel's built-in language files and Tailwind's RTL plugin.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon accent-gradient-2"><i class="fas fa-chart-bar"></i></div>
+                    <h4>Dashboard Analytics</h4>
+                    <p>Real-time sales charts, top-selling products, and revenue summaries displayed
+                        on the main dashboard — powered by Livewire components.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Tech Stack ── -->
+    <section class="project-section tech-section">
+        <div class="container">
+            <h2 class="project-section-title">Tech Stack</h2>
+            <p class="project-section-subtitle">The TALL stack — reactive, server-driven, no separate SPA needed.</p>
+            <div class="tech-cards-grid">
+                <div class="tech-card">
+                    <i class="fab fa-laravel"></i>
+                    <div class="tech-card-name">Laravel 10</div>
+                    <div class="tech-card-role">Core Framework</div>
+                </div>
+                <div class="tech-card">
+                    <i class="fas fa-bolt"></i>
+                    <div class="tech-card-name">Livewire</div>
+                    <div class="tech-card-role">Reactive Components</div>
+                </div>
+                <div class="tech-card">
+                    <i class="fas fa-wind"></i>
+                    <div class="tech-card-name">Tailwind CSS</div>
+                    <div class="tech-card-role">Utility-first CSS</div>
+                </div>
+                <div class="tech-card">
+                    <i class="fas fa-mountain"></i>
+                    <div class="tech-card-name">Alpine.js</div>
+                    <div class="tech-card-role">Client-side Logic</div>
+                </div>
+                <div class="tech-card">
+                    <i class="fas fa-database"></i>
+                    <div class="tech-card-name">MySQL</div>
+                    <div class="tech-card-role">Database</div>
+                </div>
+                <div class="tech-card">
+                    <i class="fas fa-language"></i>
+                    <div class="tech-card-name">Laravel i18n</div>
+                    <div class="tech-card-role">Localisation</div>
+                </div>
+                <div class="tech-card">
+                    <i class="fab fa-git-alt"></i>
+                    <div class="tech-card-name">Git / GitHub</div>
+                    <div class="tech-card-role">Version Control</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Architecture ── -->
+    <section class="project-section architecture-section">
+        <div class="container">
+            <h2 class="project-section-title">Architecture Highlights</h2>
+            <p class="project-section-subtitle">TALL stack patterns for a maintainable admin panel.</p>
+            <div class="arch-grid">
+                <ul class="arch-list">
+                    <li>
+                        <div class="arch-icon"><i class="fas fa-bolt"></i></div>
+                        <div class="arch-text">
+                            <strong>Livewire Data Tables</strong>
+                            <span>Product, order, and user lists are Livewire components with built-in
+                                search, sort, and pagination — no JavaScript required.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="arch-icon"><i class="fas fa-language"></i></div>
+                        <div class="arch-text">
+                            <strong>RTL-aware Layout</strong>
+                            <span>Tailwind's RTL plugin and Laravel's locale middleware automatically
+                                flip the entire UI layout when Arabic is selected.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="arch-icon"><i class="fas fa-image"></i></div>
+                        <div class="arch-text">
+                            <strong>Spatie Media Library</strong>
+                            <span>Product images are managed through Spatie Media Library, providing
+                                image conversion, thumbnails, and clean URL generation.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="arch-icon"><i class="fas fa-exchange-alt"></i></div>
+                        <div class="arch-text">
+                            <strong>Order Status Machine</strong>
+                            <span>Order transitions are enforced by a state machine pattern — invalid
+                                state jumps (e.g. delivered → pending) are rejected at the model layer.</span>
+                        </div>
+                    </li>
+                </ul>
+                <div class="code-block">
+                    <div class="code-block-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="code-block-title">ProductsTable.php (Livewire)</span>
+                    </div>
+                    <pre><span class="code-comment">// Reactive data table component</span>
+<span class="code-keyword">class</span> <span class="code-class">ProductsTable</span> <span class="code-keyword">extends</span> <span class="code-class">Component</span>
+{
+    <span class="code-keyword">public</span> <span class="code-class">string</span> <span class="code-param">$search</span> = <span class="code-string">''</span>;
+    <span class="code-keyword">public</span> <span class="code-class">string</span> <span class="code-param">$sortBy</span> = <span class="code-string">'created_at'</span>;
+    <span class="code-keyword">public</span> <span class="code-class">string</span> <span class="code-param">$sortDir</span> = <span class="code-string">'desc'</span>;
+    <span class="code-keyword">public</span> <span class="code-class">int</span> <span class="code-param">$perPage</span> = 15;
+
+    <span class="code-keyword">public function</span> <span class="code-method">render</span>(): <span class="code-class">View</span>
+    {
+        <span class="code-keyword">return</span> <span class="code-method">view</span>(<span class="code-string">'livewire.products-table'</span>, [
+            <span class="code-string">'products'</span> =&gt; <span class="code-class">Product</span>::<span class="code-method">search</span>(<span class="code-param">$this</span>-&gt;search)
+                -&gt;<span class="code-method">orderBy</span>(<span class="code-param">$this</span>-&gt;sortBy, <span class="code-param">$this</span>-&gt;sortDir)
+                -&gt;<span class="code-method">paginate</span>(<span class="code-param">$this</span>-&gt;perPage),
+        ]);
+    }
+}</pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── CTA ── -->
+    <section class="project-cta-section">
+        <div class="container">
+            <h2>Explore the Source Code</h2>
+            <p>See how the TALL stack delivers a reactive, multi-language admin panel without
+                the complexity of a separate SPA framework.</p>
+            <div class="cta-buttons">
+                <a href="https://github.com/Mohammed-Alijl/hilwa_e-commerce" target="_blank" class="btn-primary">
+                    <i class="fab fa-github"></i> View on GitHub
+                </a>
+                <a href="../index.html#contact" class="btn-secondary">
+                    <i class="fas fa-envelope"></i> Get In Touch
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── More Projects ── -->
+    <section class="project-section more-projects-section">
+        <div class="container">
+            <h2 class="project-section-title">More Projects</h2>
+            <p class="project-section-subtitle">Explore other work from my portfolio.</p>
+            <div class="more-projects-grid">
+                <a href="ecommerce-api.html" class="mini-project-card">
+                    <div class="mini-project-banner accent-gradient-1">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <div class="mini-project-info">
+                        <h4>E-Commerce RESTful API</h4>
+                        <p>Full-featured Laravel backend API with cart, checkout, and shipping logic.</p>
+                        <div class="mini-project-arrow">View project <i class="fas fa-arrow-right"></i></div>
+                    </div>
+                </a>
+                <a href="invoicecore.html" class="mini-project-card">
+                    <div class="mini-project-banner accent-gradient-2">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                    </div>
+                    <div class="mini-project-info">
+                        <h4>InvoiceCore — Billing Dashboard</h4>
+                        <p>Comprehensive billing system with RBAC and localized dashboard.</p>
+                        <div class="mini-project-arrow">View project <i class="fas fa-arrow-right"></i></div>
+                    </div>
+                </a>
+                <a href="find-out.html" class="mini-project-card">
+                    <div class="mini-project-banner accent-gradient-1">
+                        <i class="fas fa-search-location"></i>
+                    </div>
+                    <div class="mini-project-info">
+                        <h4>Find-Out — Service Marketplace</h4>
+                        <p>Bilingual marketplace with REST API and Tailwind admin panel.</p>
+                        <div class="mini-project-arrow">View project <i class="fas fa-arrow-right"></i></div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="https://github.com/Mohammed-Alijl" target="_blank" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/mohammed-alajel" target="_blank" class="social-link"><i class="fab fa-linkedin"></i></a>
+            </div>
+            <p>&copy; 2025 Mohammed Alajel. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop"><i class="fas fa-arrow-up"></i></button>
+    <script src="../js/project.js"></script>
+</body>
+</html>
